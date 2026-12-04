@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="cs">
 
@@ -7,21 +8,22 @@
     <title>Projekt Ústí nad Labem</title>
     <link rel="icon" type="image/png"
         href="https://cdn.discordapp.com/attachments/1557803948122046544/1557803966648033431/Game_Ico_1024.png?ex=6ac92180&is=6ac7d000&hm=6626bfe038775195acc8d2022523e1ac6d77a51566b5e7437e8e13609e984b68&">
+
     <style>
         * {
             box-sizing: border-box;
             margin: 0;
-            padding: 0
+            padding: 0;
         }
 
         html {
-            scroll-behavior: smooth
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: Arial, Helvetica, sans-serif;
             background: #101010;
-            color: white
+            color: white;
         }
 
         .horni-lista {
@@ -37,7 +39,7 @@
             z-index: 1000;
             display: flex;
             align-items: center;
-            justify-content: center
+            justify-content: center;
         }
 
         .logo-link {
@@ -47,7 +49,7 @@
             transform: translateY(-50%);
             display: flex;
             align-items: center;
-            text-decoration: none
+            text-decoration: none;
         }
 
         .horni-lista-logo {
@@ -55,18 +57,18 @@
             height: 43px;
             width: auto;
             object-fit: contain;
-            transition: opacity .2s ease
+            transition: opacity .2s ease;
         }
 
         .logo-link:hover .horni-lista-logo {
-            opacity: .82
+            opacity: .82;
         }
 
         .horni-lista-stred {
             height: 100%;
             display: flex;
             align-items: center;
-            gap: 2px
+            gap: 2px;
         }
 
         .horni-lista-stred a {
@@ -79,15 +81,15 @@
             text-decoration: none;
             font-size: 14px;
             font-weight: 500;
-            transition: color .2s ease
+            transition: color .2s ease;
         }
 
         .horni-lista-stred a:hover {
-            color: white
+            color: white;
         }
 
         .horni-lista-stred a.aktivni {
-            color: white
+            color: white;
         }
 
         .horni-lista-stred a.aktivni::after {
@@ -99,14 +101,14 @@
             height: 2px;
             transform: translateX(-50%);
             background: white;
-            border-radius: 10px
+            border-radius: 10px;
         }
 
         .horni-lista-prava {
             position: absolute;
             right: 18px;
             display: flex;
-            align-items: center
+            align-items: center;
         }
 
         .uzivatel {
@@ -119,13 +121,13 @@
             border: 1px solid rgba(255, 255, 255, .09);
             border-radius: 50%;
             text-decoration: none;
-            transition: .2s ease
+            transition: .2s ease;
         }
 
         .uzivatel:hover {
             color: white;
             background: rgba(255, 255, 255, .08);
-            border-color: rgba(255, 255, 255, .16)
+            border-color: rgba(255, 255, 255, .16);
         }
 
         .uzivatel svg {
@@ -134,7 +136,7 @@
             stroke: currentColor;
             stroke-width: 1.8;
             stroke-linecap: round;
-            stroke-linejoin: round
+            stroke-linejoin: round;
         }
 
         .download-uvod {
@@ -147,7 +149,7 @@
             text-align: center;
             background-image: linear-gradient(to bottom, rgba(0, 0, 0, .18), rgba(0, 0, 0, .78)), url("https://github.com/GoodKubiceek/UstiNadLabem/blob/main/Nahled1.png?raw=true");
             background-size: cover;
-            background-position: center
+            background-position: center;
         }
 
         .download-uvod::after {
@@ -158,13 +160,13 @@
             bottom: 0;
             height: 100px;
             background: linear-gradient(to bottom, transparent, #101010);
-            pointer-events: none
+            pointer-events: none;
         }
 
         .download-uvod-obsah {
             position: relative;
             z-index: 1;
-            max-width: 800px
+            max-width: 800px;
         }
 
         .download-uvod h1 {
@@ -173,25 +175,25 @@
             line-height: 1.1;
             font-weight: 600;
             letter-spacing: -1px;
-            text-shadow: 0 4px 25px rgba(0, 0, 0, .45)
+            text-shadow: 0 4px 25px rgba(0, 0, 0, .45);
         }
 
         .download-cast {
             min-height: 600px;
             padding: 55px 30px 100px;
-            background: #101010
+            background: #101010;
         }
 
         .download-obsah {
             width: 60%;
             max-width: 1000px;
-            margin: 0 auto
+            margin: 0 auto;
         }
 
         .download-karty {
             display: flex;
             flex-direction: column;
-            gap: 22px
+            gap: 22px;
         }
 
         .download-karta {
@@ -207,13 +209,13 @@
             border: 1px solid rgba(255, 255, 255, .06);
             border-radius: 8px;
             overflow: hidden;
-            transition: .2s ease
+            transition: .2s ease;
         }
 
         .download-karta:hover {
             transform: translateY(-2px);
             border-color: rgba(255, 255, 255, .12);
-            background: #1e1e1e
+            background: #1e1e1e;
         }
 
         .demo-karta {
@@ -241,7 +243,7 @@
             font-size: 25px;
             line-height: 1.2;
             font-weight: 600;
-            color: white
+            color: white;
         }
 
         .download-karta p {
@@ -249,11 +251,11 @@
             margin-bottom: 25px;
             font-size: 15px;
             line-height: 1.75;
-            color: rgba(255, 255, 255, .65)
+            color: rgba(255, 255, 255, .65);
         }
 
         .demo-karta p {
-            color: rgba(255, 255, 255, .8)
+            color: rgba(255, 255, 255, .8);
         }
 
         .download-tlacitko {
@@ -268,13 +270,13 @@
             text-decoration: none;
             font-size: 14px;
             font-weight: 600;
-            transition: .2s ease
+            transition: .2s ease;
         }
 
         .download-tlacitko:hover {
             background: white;
             transform: translateY(-1px);
-            box-shadow: 0 7px 20px rgba(0, 0, 0, .25)
+            box-shadow: 0 7px 20px rgba(0, 0, 0, .25);
         }
 
         .starsi-verze {
@@ -285,116 +287,116 @@
             font-weight: 500;
             text-decoration: none;
             padding: 8px 0;
-            transition: .2s ease
+            transition: .2s ease;
         }
 
         .starsi-verze::after {
             content: "→";
             margin-left: 8px;
             color: rgba(255, 255, 255, .35);
-            transition: .2s ease
+            transition: .2s ease;
         }
 
         .starsi-verze:hover {
             color: white;
-            padding-left: 4px
+            padding-left: 4px;
         }
 
         .starsi-verze:hover::after {
             color: white;
-            transform: translateX(3px)
+            transform: translateX(3px);
         }
 
         @media(max-width:900px) {
             .download-obsah {
-                width: 80%
+                width: 80%;
             }
         }
 
         @media(max-width:700px) {
-            .-link {
-                left: 12px
+            .logo-link {
+                left: 12px;
             }
 
-            .horni-lista- {
-                height: 37px
+            .horni-lista-logo {
+                height: 37px;
             }
 
             .horni-lista-stred {
-                gap: 0
+                gap: 0;
             }
 
             .horni-lista-stred a {
                 padding: 0 8px;
-                font-size: 12px
+                font-size: 12px;
             }
 
             .horni-lista-prava {
-                right: 7px
+                right: 7px;
             }
 
             .uzivatel {
                 width: 38px;
-                height: 38px
+                height: 38px;
             }
 
             .download-uvod {
                 min-height: 50vh;
-                padding: 130px 20px 80px
+                padding: 130px 20px 80px;
             }
 
             .download-uvod h1 {
-                font-size: 36px
+                font-size: 36px;
             }
 
             .download-cast {
-                padding: 45px 20px 70px
+                padding: 45px 20px 70px;
             }
 
             .download-obsah {
-                width: 100%
+                width: 100%;
             }
 
             .download-karta {
                 min-height: 0;
                 padding: 30px;
-                border-radius: 7px
+                border-radius: 7px;
             }
 
             .download-karta h2 {
-                font-size: 22px
+                font-size: 22px;
             }
 
             .download-karta p {
-                font-size: 14px
+                font-size: 14px;
             }
         }
 
         @media(max-width:480px) {
             .horni-lista-stred a {
                 padding: 0 5px;
-                font-size: 11px
+                font-size: 11px;
             }
 
-            .-link {
-                left: 8px
+            .logo-link {
+                left: 8px;
             }
 
-            .horni-lista- {
+            .horni-lista-logo {
                 max-width: 105px;
-                height: auto
+                height: auto;
             }
 
             .download-uvod h1 {
-                font-size: 32px
+                font-size: 32px;
             }
 
             .download-karta {
-                padding: 25px
+                padding: 25px;
             }
 
             .download-tlacitko {
-                width: 100%
+                width: 100%;
             }
         }
     </style>
@@ -402,15 +404,20 @@
 
 <body>
     <nav class="horni-lista">
-        <a href="index.html" class="-link"><img
-                src="https://cdn.discordapp.com/attachments/1557803948122046544/1557803966992224276/Game_ico_1024_Wide.png?ex=6ac92180&is=6ac7d000&hm=03d49eb0b76ee44d15aa48155017df02f421fd66dfb8e89719f6da089a463aa6&"
-                alt="Logo" class="horni-lista-logo"></a>
+        <a href="index.html" class="logo-link">
+            <img
+                src="https://raw.githubusercontent.com/GoodKubiceek/UstiNadLabem/refs/heads/main/Game_ico_1024_Wide.png"
+                alt="Logo"
+                class="horni-lista-logo">
+        </a>
+
         <div class="horni-lista-stred">
             <a href="index.html">Home</a>
             <a href="#">News</a>
             <a href="download.html" class="aktivni">Download</a>
             <a href="#">Community</a>
         </div>
+
         <div class="horni-lista-prava">
             <a href="login.html" class="uzivatel">
                 <svg viewBox="0 0 24 24" fill="none">
@@ -420,27 +427,34 @@
             </a>
         </div>
     </nav>
+
     <main>
         <section class="download-uvod">
             <div class="download-uvod-obsah">
                 <h1>Soubory ke stažení</h1>
             </div>
         </section>
+
         <section class="download-cast">
             <div class="download-obsah">
                 <div class="download-karty">
                     <div class="download-karta demo-karta">
                         <h2>Demo verze</h2>
-                        <p>Demo verze hry obsahuje pár realistických vozidel a linek. Časem do hry přibydou další vozy a
+                        <p>
+                            Demo verze hry obsahuje pár realistických vozidel a linek. Časem do hry přibydou další vozy a
                             linky. Jelikož se jedná o demo verzi hry, mohou se objevit malé i větší chyby. Každou chybu
                             se snažíme co nejlépe a nejrychleji opravit.<br><br>Děkujeme moc, že naši hru hrajete a
-                            sdílíte s námi ty nejlepší momenty z našeho projektu!</p>
+                            sdílíte s námi ty nejlepší momenty z našeho projektu!
+                        </p>
                         <a href="https://github.com/GoodKubiceek/UstiNadLabem/releases/download/Demo-Version/ProjektUnL_v0.0.1.zip" class="download-tlacitko">Stáhnout demo verzi</a>
                     </div>
+
                     <div class="download-karta">
                         <h2>Starší verze hry ke stažení</h2>
-                        <p>Zde najdete starší verze hry, které si můžete stáhnout a vyzkoušet. Starší verze mohou
-                            obsahovat více chyb a některé věci nemusí fungovat správně.</p>
+                        <p>
+                            Zde najdete starší verze hry, které si můžete stáhnout a vyzkoušet. Starší verze mohou
+                            obsahovat více chyb a některé věci nemusí fungovat správně.
+                        </p>
                         <a href="old_versions.html" class="starsi-verze">Seznam starších verzí</a>
                     </div>
                 </div>
